@@ -1,0 +1,7 @@
+__pycache__
+.idea
+.vscode
+*.pyc
+.env
+.DS_Store
+downloaded_files
