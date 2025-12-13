@@ -1,4 +1,4 @@
-
+import re
 from bs4 import BeautifulSoup
 
 
@@ -13,19 +13,35 @@ def get_content_seperator():
 
 def get_content(raw_data: str, type_list: list):
     extracted_data = []
+    unfiltered_content = [] # double array
     soup = BeautifulSoup(raw_data, 'html.parser')
 
     for type in type_list:
-        extracted_data.append(soup.find_all(type))
+        unfiltered_content.append(soup.find_all(type)) # gets arrays
+
+    for sub_array in unfiltered_content:
+        for i in sub_array:
+            _text = i.get_text()
+            extracted_data.append(_text)
 
     return extracted_data
 
 
-def build_prompt(_prompt_list: list, _type_list: list):
+def build_prompt(_prompt_list: list, _type_list: list, _merged_content: str):
     for type in _type_list:
         prompt_list.append("<" + type + ">")
 
-    prompt = " ".join(prompt_list)
+    prompt = " ".join(str(x) for x in prompt_list)
+
+    cleaned_content = re.sub(r'\s+', ' ', _merged_content).strip()
+    cleaned_content = cleaned_content.replace('\\n', '')
+    cleaned_content = cleaned_content.replace("\r", '')
+    cleaned_content = cleaned_content.replace("'", '')
+    cleaned_content = cleaned_content.replace(",", '')
+    cleaned_content = cleaned_content.replace("  ", ' ')
+
+    prompt += " WEBSITE CONTENTS: " + cleaned_content
+    # print(str(cleaned_content)) # DEBUG
     return prompt
 
 content_seperator = "--- CONTENT SEPERATOR ---"

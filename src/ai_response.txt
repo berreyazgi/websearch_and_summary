@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Collected Summary — Onedio / Ookla / Wordwall / Testlericoz / Hiwell</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;line-height:1.45;margin:20px;color:#111;background:#fff}
+    header h1{margin:0 0 6px;font-size:20px}
+    header p{margin:0 0 18px;color:#444;font-size:13px}
+    section{margin-bottom:22px;padding:14px;border:1px solid #e0e0e0;border-radius:6px}
+    h2{margin:0 0 10px;font-size:16px}
+    h3{margin:10px 0 6px;font-size:14px}
+    ul{margin:6px 0 12px 20px}
+    .tags{font-size:12px;color:#666}
+    .important{background:#fff3cd;padding:8px;border-radius:4px;color:#663d00}
+    footer{font-size:12px;color:#666;margin-top:18px}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Summary of Provided Website Contents</h1>
+    <p>This page compiles and summarizes content from: Onedio (Turkish media/tests), Ookla (Speedtest), Wordwall/Testkolik community pages, Testlericoz (Turkish school tests), and Hiwell (online mental health platform).</p>
+  </header>
+
+  <section id="onedio">
+    <h2>Onedio (Turkish news, entertainment & tests) — Key overview</h2>
+    <p class="tags">Categories: Gündem, Spor, Test, Video, Yemek, Ev Yaşam & Gezi, Sağlık, Para, TV & Sinema, Eğlence, Bilgisel</p>
+
+    <h3>Main themes & highlights</h3>
+    <ul>
+      <li>Year-in-review content for 2025: political turbulence (mayoral arrests, journalist trials, diploma cancellations, protests & boycotts), Bolu hotel fire (78 victims), repeated earthquakes, temporary blocking of "Grok".</li>
+      <li>Sports milestones: A Milli Kadın Voleybol — World runner-up; Türkiye A Milli Erkek Basketbol — European runner-up.</li>
+      <li>TV & celebrity culture: popular series' ratings, cast controversies, early finales and scandals; many entertainment polls and reader-voted year-end awards (e.g., "2025 Yılının En Güvenilir Ünlüsü").</li>
+    </ul>
+
+    <h3>Tests, quizzes & interactive content (popular on Onedio)</h3>
+    <ul>
+      <li>Wide variety of personality/relationship/fun quizzes: "Siz Ne Kadar Mıçmıç Bir Çiftsiniz?", "Favori Kış Şarkını Bul", "Partnerinle Hangi Fantastik Evrende Yaşardınız?", "Sadece Kan Grubunu Seçerek Detaylı Kişilik Analizini Öğren".</li>
+      <li>Many entertainment polls: wedding dress voting, "En Güvenilir Ünlü" survey, fastest-rising beauty comparisons (e.g., Ava Yaman), and general-culture tests ("11 Soruluk Kolay Genel Kültür Testi").</li>
+      <li>Site structure emphasizes categories (Test, Gündem, Magazin, Video etc.) and "Keşfet" streams combining visited categories.</li>
+    </ul>
+
+    <h3>Navigation & site utilities</h3>
+    <ul>
+      <li>Quick links include: Son Dakika, Spor (teams), Yazio, Test categories (Psikoloji, Astroloji, İlişki, Anket, Yemek, Kişilik, Genel Kültür), Vitrin (shopping), Para (economy), TV & Sinema, Bilgisel.</li>
+      <li>Footer/legal: Hakkımızda, Gizlilik Politikası, Kullanıcı Sözleşmesi, Yayın İlkeleri, Künye, RSS. © 2025 Onedio.</li>
+    </ul>
+  </section>
+
+  <section id="ookla">
+    <h2>Ookla / Speedtest — Key points</h2>
+    <p class="tags">Services: Speedtest.net, Speedtest Global Index, Speedtest Performance Directory, Ookla Research, Apps for Android/iOS/macOS/Windows/Apple TV</p>
+
+    <h3>Essentials</h3>
+    <ul>
+      <li>Ookla provides Speedtest® services and related products (Speedtest Intelligence®, Speedtest Awards™, Speedtest Servers™).</li>
+      <li>Part of Ziff Davis; trademarks (Ookla®, Speedtest®) are federally registered and usage requires permission.</li>
+    </ul>
+
+    <h3>Apps & platforms</h3>
+    <ul>
+      <li>Apps available for: Android, iOS, Apple TV, macOS, Windows.</li>
+      <li>Other brands/offerings listed: Downdetector®, Ekahau®, RootMetrics®; Speedtest Account and paid ad removal options ("Go Remove Speedtest.net Ads").</li>
+    </ul>
+
+    <h3>Legal & support</h3>
+    <ul>
+      <li>Standard policies and resources: Accessibility, Network Status, Privacy Policy, Terms of Use, Do Not Sell My Personal Information, Methodology and Help/FAQ.</li>
+      <li>Corporate and developer resources: Advertise, Press, Methodology, Servers, Performance Directory, Research.</li>
+      <li>Copyright notice: © 2006–2025 Ookla LLC. All rights reserved.</li>
+    </ul>
+  </section>
+
+  <section id="wordwall-testkolik">
+    <h2>Wordwall / Testkolik community pages — Educational quiz/test listings</h2>
+    <p class="tags">Community-driven tests, many user-created entries and quick "test çöz" (solve test) calls</p>
+
+    <h3>Observed content</h3>
+    <ul>
+      <li>Large listing of user-created tests with many usernames (examples: Mamamaliki2008, Melekyarka72, Emineeteer22, Ardenpinar07, Cananzortuna, Nisagoknisa, Pinarkurtoglu53).</li>
+      <li>Test topics range from primary & secondary school subjects (1.–8. sınıf) to subject-specific quizzes: Fen Bilimleri, Matematik, Türkçe, İngilizce, Tarih, Sosyal Bilgiler.</li>
+      <li>Common interactive phrases: "Çöz Bakalım", "Test çöz", "Hadi test çöz", many entries tagged by grade and topic.</li>
+    </ul>
+
+    <h3>Platform capabilities (Wordwall)</h3>
+    <ul>
+      <li>Allows quick creation of printable & interactive teaching activities: "Şablon seç – İçeriğinizi girin – Yazdırılabilir ve interaktif etkinlikler paketi alın".</li>
+      <li>Community features: sharing tests, solving tests, and an emphasis on classroom/online practice.</li>
+    </ul>
+  </section>
+
+  <section id="testlericoz">
+    <h2>Testlericoz.com — Turkish school tests portal</h2>
+    <p class="tags">Focus: MEB-aligned tests for 1st–8th grades, subject categories, written exam questions, study resources</p>
+
+    <h3>Site structure & offerings</h3>
+    <ul>
+      <li>Organized by grade (1. Sınıf → 8. Sınıf) and by subject: Türkçe, Matematik, Hayat Bilgisi, Fen Bilimleri, Sosyal Bilgiler, Din Kültürü, İngilizce, İnkılap Tarihi.</li>
+      <li>Provides: topic tests, "Yazılı Soruları" (written exam questions) for 5th–8th grades, "Hesaplama" / "Takdir Teşekkür Hesaplama" utilities.</li>
+      <li>Newly added tests highlighted (examples): 3rd Grade Turkish – Sözcük ve Hece Bilgisi; 6th Grade Math – Üslü Sayılar; 7th Grade Science – Güneş Sistemi ve Ötesi; 8th Grade History – Bir Kahraman Doğuyor.</li>
+    </ul>
+
+    <h3>Pedagogy & mission</h3>
+    <ul>
+      <li>Claims to be one of Turkey's most visited test-solving sites, aligning content with MEB curriculum to help students consolidate knowledge and prepare for exams.</li>
+      <li>Free tests with answers; mobile experience and apps emphasized ("Testleri çöz mobil site ve uygulamalarıyla ihtiyaç duyduğun her an yanında!").</li>
+      <li>Footer/legal: Künye, Hakkımızda, Gizlilik Politikası, İletişim. Copyright © 2025.</li>
+    </ul>
+  </section>
+
+  <section id="hiwell">
+    <h2>Hiwell — Online mental health services & psychological tests</h2>
+    <p class="tags">Services: Online therapy, diet, psychologists/psychiatrists, extensive psych tests (GAD-7, PHQ-9, PTSD, AUDIT, etc.)</p>
+
+    <h3>Services & accessibility</h3>
+    <ul>
+      <li>Platform connecting users to 2000+ professionals for psychological support, nutrition counselling, and psychiatry services; mobile app availability and multi-language support.</li>
+      <li>Core services: Online Therapy (bireysel, çift/aile, çocuk/ergen), Online Diet, psychological test battery and therapist directory.</li>
+      <li>Sign-up & practitioner applications: Psikolog Başvuru, Psikiyatrist Başvuru, Diyetisyen Başvuru.</li>
+    </ul>
+
+    <h3>Psychological tests listed (frequently referenced)</h3>
+    <ul>
+      <li>Anksiyete (GAD-7), Depresyon (PHQ-9), Travmatik Yas, Travma Sonrası Stres Bozukluğu (TSSB inventory), Sosyal Kaygı (Social Interaction Anxiety Scale), Alkol Bağımlılığı (AUDIT).</li>
+      <li>Other scales: DASS21 (stres), Öfke Testi (anger), Öz Güven Testi (self-confidence), Fobi Testi, Dikkat Dağınıklığı (ADHD) for adults, Obsesif Kompulsif (Maudsley OCD), Borderline Personality inventory, Aleksitimi (alexithymia/emotional awareness).</li>
+      <li>Each test entry is described with purpose and brief methodology (item counts, targeted symptoms, DSM-IV/clinical alignment where relevant).</li>
+    </ul>
+
+    <h3>Safety, resources & popular topics</h3>
+    <ul>
+      <li>Crisis instructions: explicit notice advising not to use the site in acute crises; emergency numbers listed (Acil Yardım 112/911, Aile İçi Şiddet 183, LGBT+ Danışma 0850 888 54 28, Uyuşturucu ile Mücadele 191).</li>
+      <li>Popular article topics: panic/heart palpitations, fear of death, addiction, attention deficit, emotional numbness, overthinking, toxic relationships, mourning process, emotional manipulation, Stockholm syndrome, neurosis.</li>
+      <li>Legal & privacy: Gizlilik Politikası, Kullanıcı Sözleşmesi, Çerez Politikası, Aydınlatma Metni, Bilgi ve Kalite Yönetimi.</li>
+    </ul>
+
+    <h3>Calls to action</h3>
+    <ul>
+      <li>"Teste Başla" CTAs for each psych test; "Bize Ulaşın" for contact; app download prompts; information about how therapy works and various modalities (EMDR, Gestalt, Schema therapy).</li>
+    </ul>
+  </section>
+
+  <section id="cross-site-notes">
+    <h2>Cross-site observations & common themes</h2>
+    <ul>
+      <li>Interactive, test-driven engagement is a shared pattern — Onedio and the educational sites push quizzes and polls; Hiwell and Ookla deliver diagnostic/measurement tools (psych scales / network speed tests).</li>
+      <li>Community-driven content is strong: Wordwall/Testkolik and Onedio harness user participation (votes, quizzes, shared test content).</li>
+      <li>Legal and safety prominence: all sites include privacy/terms; Hiwell and public services emphasize crisis hotlines and emergency guidance.</li>
+      <li>Mobile & app emphasis: Ookla, Hiwell and Testlericoz highlight apps and mobile-friendly experiences.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Compiled from supplied site fragments (Onedio, Ookla/Speedtest, Wordwall/Testkolik community extracts, Testlericoz, Hiwell). This summary lists key categories, popular items, tests and resources referenced in the provided content.</p>
+  </footer>
+</body>
+</html>

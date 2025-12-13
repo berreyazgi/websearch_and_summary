@@ -3,5 +3,5 @@ selenium==4.39.0
 requests==2.32.5
 seleniumbase==4.45.1
 python-dotenv==1.2.1
-IronPdf==2025.9.1.4
+weasyprint==67.0
 openai==2.11.0
